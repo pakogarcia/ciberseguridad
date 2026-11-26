@@ -911,6 +911,22 @@ const RESOURCES_DATA = [
     schedule: 'Consulta gratuita 24/7 por WhatsApp y web',
     url: 'https://maldita.es/timo/',
     urgent: false
+  },
+  {
+    name: 'AlertCops (Ministerio del Interior — Policía y Guardia Civil)',
+    role: 'App oficial gratuita con botón SOS (ubicación y audio de 10 s), chat discreto de denuncias y función Guardián',
+    contact: 'Policía Nacional y Guardia Civil · Disponible en Android (Google Play) e iOS (App Store)',
+    schedule: '24 horas · Conexión directa con el centro policial más cercano',
+    url: 'https://alertcops.ses.mir.es/publico/alertcops/',
+    urgent: true
+  },
+  {
+    name: 'ēllu — Seguridad y coordinación familiar',
+    role: 'App española de localización consensuada, avisos de llegada/salida, función Acompáñame y botón SOS familiar',
+    contact: 'Círculos de confianza sin publicidad ni venta de datos (alternativa no invasiva)',
+    schedule: 'Disponible gratis en Android e iOS',
+    url: 'https://play.google.com/store/apps/details?id=com.ellu.chat&hl=es_419',
+    urgent: false
   }
 ];
 
