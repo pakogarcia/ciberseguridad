@@ -472,24 +472,38 @@
     const grid = document.getElementById('familyWatchGrid');
     if (!grid) return;
 
-    const guideCard = `
-      <article class="card" style="justify-content:center;">
-        <span class="badge badge-teal" style="align-self:flex-start;">Guía de diálogo</span>
-        <h3>Cómo comentar el vídeo en familia (5 minutos)</h3>
-        <p>Más útil que dar un sermón es verlo juntos y lanzar tres preguntas abiertas al terminar:</p>
-        <ol class="card-list">
-          <li><strong>«¿Qué habrías hecho tú</strong> si te hubiera llegado esa imagen o mensaje?»</li>
-          <li><strong>«¿En qué momento</strong> crees que la situación se fue de las manos?»</li>
-          <li><strong>«Si algún día te ocurre algo parecido,</strong> ¿tienes claro que puedes contárnoslo sin miedo a que te castiguemos quitándote el móvil?»</li>
-        </ol>
-      </article>`;
+    const existingGuide = document.getElementById('familyWatchGuideBox');
+    if (existingGuide) existingGuide.remove();
 
-    if (FAMILY_WATCH_VIDEOS.length === 1) {
-      grid.className = 'grid-2';
-      grid.innerHTML = renderVideoCard(FAMILY_WATCH_VIDEOS[0]) + guideCard;
+    const guideItemsHtml = `
+      <ol class="card-list" style="margin-top:0.4rem;">
+        <li><strong>«¿Qué habrías hecho tú</strong> si te hubiera llegado esa imagen o mensaje?»</li>
+        <li><strong>«¿En qué momento</strong> crees que la situación se fue de las manos?»</li>
+        <li><strong>«Si algún día te ocurre algo parecido,</strong> ¿tienes claro que puedes contárnoslo sin miedo a que te castiguemos quitándote el móvil?»</li>
+      </ol>`;
+
+    if (FAMILY_WATCH_VIDEOS.length <= 2) {
+      const guideCard = `
+        <article class="card" style="justify-content:center;">
+          <span class="badge badge-teal" style="align-self:flex-start;">Guía de diálogo</span>
+          <h3>Cómo comentar el vídeo en familia (5 minutos)</h3>
+          <p>Más útil que dar un sermón es verlo juntos y lanzar tres preguntas abiertas al terminar:</p>
+          ${guideItemsHtml}
+        </article>`;
+      grid.className = FAMILY_WATCH_VIDEOS.length === 1 ? 'grid-2' : 'grid-3';
+      grid.innerHTML = FAMILY_WATCH_VIDEOS.map(renderVideoCard).join('') + guideCard;
     } else {
       grid.className = 'grid-3';
-      grid.innerHTML = FAMILY_WATCH_VIDEOS.map(renderVideoCard).join('') + guideCard;
+      grid.innerHTML = FAMILY_WATCH_VIDEOS.map(renderVideoCard).join('');
+      const callout = document.createElement('div');
+      callout.id = 'familyWatchGuideBox';
+      callout.className = 'callout teal';
+      callout.style.marginTop = '1.25rem';
+      callout.innerHTML = `
+        <strong>Guía rápida para comentar estos vídeos en familia (5 minutos):</strong>
+        Más útil que dar un sermón es ver uno juntos y lanzar tres preguntas abiertas al terminar:
+        ${guideItemsHtml}`;
+      grid.insertAdjacentElement('afterend', callout);
     }
   }
 

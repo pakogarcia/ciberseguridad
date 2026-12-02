@@ -1117,6 +1117,13 @@ const FAMILY_WATCH_VIDEOS = [
     channel: 'Agencia Española de Protección de Datos',
     duration: 'Corto animado',
     note: 'Corto educativo sobre los riesgos de publicar datos personales, rutinas y geolocalización en tiempo real en redes sociales.'
+  },
+  {
+    id: 'k75Lg3Smk4A',
+    title: 'GROOMING: Creo que me gustas (Cortometraje)',
+    channel: 'Colegio María Montessori',
+    duration: 'Cortometraje',
+    note: 'Cortometraje educativo sobre el engaño en redes sociales y cómo detectar a tiempo una situación de grooming.'
   }
 ];
 
