@@ -1110,6 +1110,13 @@ const FAMILY_WATCH_VIDEOS = [
     channel: 'Agencia Española de Protección de Datos',
     duration: 'Corto animado',
     note: 'Animación pensada para ver juntos padres e hijos y reflexionar sobre privacidad, sexting, ciberacoso y huella digital.'
+  },
+  {
+    id: '-x1-hdcF2TU',
+    title: 'PLANAZO DE FIN DE SEMANA (Versión larga)',
+    channel: 'Agencia Española de Protección de Datos',
+    duration: 'Corto animado',
+    note: 'Corto educativo sobre los riesgos de publicar datos personales, rutinas y geolocalización en tiempo real en redes sociales.'
   }
 ];
 
