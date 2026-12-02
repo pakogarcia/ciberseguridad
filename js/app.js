@@ -7,6 +7,7 @@
     WARNING_SIGNS,
     ACTION_PROTOCOL,
     VIDEOS_DATA,
+    FAMILY_WATCH_VIDEOS,
     NEWS_DATA,
     CRISIS_SCENARIOS,
     RESOURCES_DATA,
@@ -417,14 +418,9 @@
     }
   }
 
-  // -------------------- VIDEOTECA YOUTUBE --------------------
-  function renderVideos(filter = 'all') {
-    const grid = document.getElementById('videosGrid');
-    const list = filter === 'all' ? VIDEOS_DATA : VIDEOS_DATA.filter((v) => v.category === filter);
-
-    grid.innerHTML = list
-      .map(
-        (v) => `
+  // -------------------- VIDEOTECA YOUTUBE Y VER EN FAMILIA --------------------
+  function renderVideoCard(v) {
+    return `
       <article class="video-card">
         <div class="video-thumb-wrap">
           <img
@@ -469,9 +465,39 @@
             </a>
           </div>
         </div>
-      </article>`
-      )
-      .join('');
+      </article>`;
+  }
+
+  function renderFamilyWatch() {
+    const grid = document.getElementById('familyWatchGrid');
+    if (!grid) return;
+
+    const guideCard = `
+      <article class="card" style="justify-content:center;">
+        <span class="badge badge-teal" style="align-self:flex-start;">Guía de diálogo</span>
+        <h3>Cómo comentar el vídeo en familia (5 minutos)</h3>
+        <p>Más útil que dar un sermón es verlo juntos y lanzar tres preguntas abiertas al terminar:</p>
+        <ol class="card-list">
+          <li><strong>«¿Qué habrías hecho tú</strong> si te hubiera llegado esa imagen o mensaje?»</li>
+          <li><strong>«¿En qué momento</strong> crees que la situación se fue de las manos?»</li>
+          <li><strong>«Si algún día te ocurre algo parecido,</strong> ¿tienes claro que puedes contárnoslo sin miedo a que te castiguemos quitándote el móvil?»</li>
+        </ol>
+      </article>`;
+
+    if (FAMILY_WATCH_VIDEOS.length === 1) {
+      grid.className = 'grid-2';
+      grid.innerHTML = renderVideoCard(FAMILY_WATCH_VIDEOS[0]) + guideCard;
+    } else {
+      grid.className = 'grid-3';
+      grid.innerHTML = FAMILY_WATCH_VIDEOS.map(renderVideoCard).join('') + guideCard;
+    }
+  }
+
+  function renderVideos(filter = 'all') {
+    const grid = document.getElementById('videosGrid');
+    const list = filter === 'all' ? VIDEOS_DATA : VIDEOS_DATA.filter((v) => v.category === filter);
+
+    grid.innerHTML = list.map(renderVideoCard).join('');
   }
 
   // -------------------- NOTICIAS Y CASOS REALES --------------------
@@ -670,6 +696,14 @@
         title: r.title,
         desc: r.summary,
         target: r.category === 'ia' ? '#bloque-3' : '#bloque-2'
+      })
+    );
+    FAMILY_WATCH_VIDEOS.forEach((v) =>
+      entries.push({
+        type: 'Para ver en familia',
+        title: v.title,
+        desc: `${v.channel} · ${v.note}`,
+        videoId: v.id
       })
     );
     VIDEOS_DATA.forEach((v) =>
@@ -940,6 +974,7 @@
   renderSignals();
   renderActionProtocol();
   renderWorkshop('taller-1');
+  renderFamilyWatch();
   renderVideos('all');
   renderNews('all');
   renderResources();

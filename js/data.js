@@ -1103,6 +1103,16 @@ const NEWS_DATA = [
   }
 ];
 
+const FAMILY_WATCH_VIDEOS = [
+  {
+    id: 'KzahZqZPwLc',
+    title: 'UN VÍDEO MUY ESPECIAL (Versión larga)',
+    channel: 'Agencia Española de Protección de Datos',
+    duration: 'Corto animado',
+    note: 'Animación pensada para ver juntos padres e hijos y reflexionar sobre privacidad, sexting, ciberacoso y huella digital.'
+  }
+];
+
 window.CIBER_DATA = {
   APPS_DATA,
   HIDDEN_MECHANICS,
@@ -1111,6 +1121,7 @@ window.CIBER_DATA = {
   WARNING_SIGNS,
   ACTION_PROTOCOL,
   VIDEOS_DATA,
+  FAMILY_WATCH_VIDEOS,
   NEWS_DATA,
   CRISIS_SCENARIOS,
   RESOURCES_DATA,
