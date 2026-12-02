@@ -1124,6 +1124,13 @@ const FAMILY_WATCH_VIDEOS = [
     channel: 'Colegio María Montessori',
     duration: 'Cortometraje',
     note: 'Cortometraje educativo sobre el engaño en redes sociales y cómo detectar a tiempo una situación de grooming.'
+  },
+  {
+    id: 'srZxxaguSC4',
+    title: 'Corto "Sexting" - Semana de la ESI en el #CNLP',
+    channel: 'Colegio Nacional',
+    duration: 'Cortometraje',
+    note: 'Cortometraje escolar sobre el sexting, el respeto y las consecuencias de difundir imágenes íntimas sin consentimiento.'
   }
 ];
 

@@ -493,7 +493,7 @@
       grid.className = FAMILY_WATCH_VIDEOS.length === 1 ? 'grid-2' : 'grid-3';
       grid.innerHTML = FAMILY_WATCH_VIDEOS.map(renderVideoCard).join('') + guideCard;
     } else {
-      grid.className = 'grid-3';
+      grid.className = FAMILY_WATCH_VIDEOS.length === 4 ? 'grid-2' : 'grid-3';
       grid.innerHTML = FAMILY_WATCH_VIDEOS.map(renderVideoCard).join('');
       const callout = document.createElement('div');
       callout.id = 'familyWatchGuideBox';
