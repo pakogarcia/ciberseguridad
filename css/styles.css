@@ -584,43 +584,58 @@ button {
 }
 
 .roadmap-extras {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.55rem;
-  margin-top: 0.75rem;
-  padding-top: 0.75rem;
+  margin-top: 0.85rem;
+  padding-top: 0.8rem;
   border-top: 1px dashed var(--border);
 }
 
 .roadmap-extras-label {
-  font-size: 0.76rem;
+  display: block;
+  font-size: 0.72rem;
   font-weight: 800;
   text-transform: uppercase;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.05em;
   color: var(--text-muted);
-  margin-right: 0.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.roadmap-extras-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 0.6rem;
 }
 
 .roadmap-chip {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  padding: 0.34rem 0.8rem;
-  border-radius: 999px;
-  border: 1px solid var(--border-strong);
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.55rem 0.75rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
   background: var(--bg-page);
   color: var(--text-main);
-  font-size: 0.82rem;
-  font-weight: 700;
   transition: all 0.15s ease;
+}
+
+.roadmap-chip-kicker {
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--teal);
+}
+
+.roadmap-chip-title {
+  font-size: 0.81rem;
+  font-weight: 700;
+  line-height: 1.25;
 }
 
 .roadmap-chip:hover {
   border-color: var(--teal);
   background: var(--teal-soft);
-  color: var(--teal);
   text-decoration: none;
+  transform: translateY(-2px);
 }
 
 .roadmap-num {
@@ -1382,6 +1397,10 @@ button {
   .workshop-tabs {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
+  .roadmap-extras-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 640px) {
@@ -1393,6 +1412,10 @@ button {
   .stats-grid,
   .pacto-signatures {
     grid-template-columns: 1fr;
+  }
+
+  .roadmap-extras-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
