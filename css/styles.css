@@ -54,6 +54,7 @@
 html {
   scroll-behavior: smooth;
   font-size: 16px;
+  overflow-x: clip;
 }
 
 body {
@@ -63,6 +64,27 @@ body {
   background: var(--bg-page);
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+.hero-grid > *,
+.grid-2 > *,
+.grid-3 > *,
+.grid-4 > *,
+.footer-grid > *,
+.pacto-form-grid > * {
+  min-width: 0;
+}
+
+a,
+p,
+li,
+h1,
+h2,
+h3,
+h4,
+.callout {
+  overflow-wrap: anywhere;
 }
 
 img,
@@ -1403,7 +1425,121 @@ button {
   }
 }
 
+.show-mobile {
+  display: none;
+}
+
 @media (max-width: 640px) {
+  .hide-mobile {
+    display: none;
+  }
+
+  .show-mobile {
+    display: inline;
+  }
+
+  .sos-strip {
+    font-size: 0.78rem;
+    padding: 0.35rem 0;
+  }
+
+  .sos-strip-inner {
+    flex-wrap: nowrap;
+    gap: 0.5rem;
+  }
+
+  .sos-extra {
+    display: none;
+  }
+
+  .sos-btn {
+    padding: 0.25rem 0.68rem;
+    font-size: 0.76rem;
+    white-space: nowrap;
+  }
+
+  .header-inner {
+    min-height: 56px;
+  }
+
+  .author-strip {
+    font-size: 0.76rem;
+    padding: 0.38rem 0;
+  }
+
+  .author-strip-inner {
+    gap: 0.35rem 0.75rem;
+  }
+
+  .author-links {
+    gap: 0.45rem 0.75rem;
+  }
+
+  .hero {
+    padding: 1.35rem 0 1.75rem;
+  }
+
+  .hero-grid {
+    gap: 1.35rem;
+  }
+
+  .hero-eyebrow {
+    font-size: 0.7rem;
+    padding: 0.24rem 0.65rem;
+    margin-bottom: 0.65rem;
+  }
+
+  .hero h1 {
+    font-size: 1.62rem;
+    margin-bottom: 0.65rem;
+  }
+
+  .hero-lead {
+    font-size: 0.93rem;
+    line-height: 1.48;
+    margin-bottom: 1rem;
+  }
+
+  .hero-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.5rem;
+    margin-bottom: 0.9rem;
+  }
+
+  .hero-actions .btn {
+    padding: 0.55rem 0.5rem;
+    font-size: 0.8rem;
+    text-align: center;
+    min-width: 0;
+  }
+
+  .container {
+    padding: 0 0.9rem;
+  }
+
+  .hero-eyebrow {
+    display: inline-block;
+    max-width: 100%;
+    line-height: 1.35;
+  }
+
+  .hero-search-wrap {
+    max-width: 100%;
+  }
+
+  .hero-search-input {
+    font-size: 0.86rem;
+    padding: 0.78rem 0.85rem 0.78rem 2.5rem;
+  }
+
+  .roadmap-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    overflow-x: visible;
+    padding: 0;
+    margin: 0;
+  }
+
   .grid-2,
   .grid-3,
   .grid-4,

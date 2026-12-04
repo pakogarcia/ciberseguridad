@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css?v=20261204-1" />
+  <link rel="stylesheet" href="css/styles.css?v=20261204-2" />
 </head>
 <body>
 
@@ -17,12 +17,15 @@
   <div class="sos-strip" role="region" aria-label="Teléfonos de ayuda inmediata">
     <div class="container sos-strip-inner">
       <div class="sos-numbers">
-        <span class="sos-pill">INCIBE 017 (Gratis · 8:00–23:00 · 365 días)</span>
-        <span>WhatsApp INCIBE: <strong>900 116 117</strong></span>
-        <span>ANAR Menores: <strong>900 20 20 10</strong></span>
-        <span>Emergencias: <strong>112 / 091 / 062</strong></span>
+        <span class="sos-pill">INCIBE 017 <span class="hide-mobile">(Gratis · 8:00–23:00 · 365 días)</span><span class="show-mobile">· 112</span></span>
+        <span class="sos-extra">WhatsApp INCIBE: <strong>900 116 117</strong></span>
+        <span class="sos-extra">ANAR Menores: <strong>900 20 20 10</strong></span>
+        <span class="sos-extra">Emergencias: <strong>112 / 091 / 062</strong></span>
       </div>
-      <button type="button" class="sos-btn" id="openSosBtn">Protocolo de Emergencia SOS</button>
+      <button type="button" class="sos-btn" id="openSosBtn">
+        <span class="hide-mobile">Protocolo de Emergencia SOS</span>
+        <span class="show-mobile">Ayuda SOS</span>
+      </button>
     </div>
   </div>
 
@@ -72,7 +75,7 @@
       <div class="author-links">
         <a class="author-link" href="mailto:pako.garcia.tutor@gmail.com">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-          pako.garcia.tutor@gmail.com
+          <span class="hide-mobile">pako.garcia.tutor@gmail.com</span><span class="show-mobile">Correo</span>
         </a>
         <a class="author-link" href="https://www.linkedin.com/in/pako-garcia/" target="_blank" rel="noopener noreferrer">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
@@ -80,7 +83,7 @@
         </a>
         <a class="author-link" href="https://wa.me/34634432487" target="_blank" rel="noopener noreferrer">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-          WhatsApp +34634432487
+          WhatsApp <span class="hide-mobile">+34634432487</span>
         </a>
       </div>
     </div>
@@ -725,7 +728,7 @@
     </div>
   </div>
 
-  <script src="js/data.js?v=20261204-1"></script>
-  <script src="js/app.js?v=20261204-1"></script>
+  <script src="js/data.js?v=20261204-2"></script>
+  <script src="js/app.js?v=20261204-2"></script>
 </body>
 </html>
