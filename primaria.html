@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CiberEscudo Primaria — Ponencia para 3.º–4.º y 5.º–6.º de Primaria | Pako García</title>
+  <meta name="description" content="Presentación interactiva y visual sobre ciberseguridad para alumnado de 3.º y 4.º de Primaria y 5.º y 6.º de Primaria, con juegos de aula, ejemplos reales y vídeos seleccionados." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/primaria.css?v=20261217-1" />
+</head>
+<body>
+
+  <div class="kids-topbar">
+    <div class="container topbar-inner">
+      <a href="#kidsHero" class="kids-brand">
+        <span class="kids-brand-badge" aria-hidden="true">🛡️</span>
+        <span>
+          CiberEscudo Primaria
+          <small>Ponencia escolar · Pako García</small>
+        </span>
+      </a>
+
+      <div class="cycle-switcher" role="tablist" aria-label="Elegir curso de la ponencia">
+        <button type="button" class="cycle-btn active" data-cycle="3-4" role="tab" aria-selected="true">
+          3.º y 4.º Primaria
+        </button>
+        <button type="button" class="cycle-btn" data-cycle="5-6" role="tab" aria-selected="false">
+          5.º y 6.º Primaria
+        </button>
+      </div>
+
+      <div class="view-controls">
+        <button type="button" id="toggleViewModeBtn" class="btn-pill active" aria-pressed="true">
+          Ver toda la presentación
+        </button>
+        <a href="./" class="btn-pill" title="Ir a la web completa para madres y padres">
+          Guía padres ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <header id="kidsHero" class="kids-hero cycle-3-4">
+    <div class="container">
+      <span id="heroTag" class="hero-tag">Ponencia 3.º y 4.º de Primaria · 8 a 10 años</span>
+      <h1 id="heroTitle">Aventura Digital Segura: ¡Juega con cabeza!</h1>
+      <p id="heroLead">Aprendemos a cuidar nuestros datos, elegir buenas contraseñas, respetar a los demás y pedir ayuda siempre que algo nos incomode.</p>
+    </div>
+  </header>
+
+  <div class="container">
+    <nav class="slide-nav-bar" aria-label="Navegación por diapositivas">
+      <div id="slideDots" class="slide-dots"></div>
+      <div id="slideArrows" class="slide-arrows">
+        <button type="button" id="prevSlideBtn" class="btn-pill">← Anterior</button>
+        <button type="button" id="nextSlideBtn" class="btn-pill">Siguiente →</button>
+      </div>
+    </nav>
+  </div>
+
+  <main id="slidesContainer" class="container slides-wrap" aria-live="polite"></main>
+
+  <footer class="kids-footer">
+    <div class="container footer-row">
+      <div>
+        <strong>Autoría: Pako García</strong> ·
+        <a href="mailto:pako.garcia.tutor@gmail.com">pako.garcia.tutor@gmail.com</a> ·
+        <a href="https://www.linkedin.com/in/pako-garcia/" target="_blank" rel="noopener noreferrer">LinkedIn</a> ·
+        <a href="https://wa.me/34634432487" target="_blank" rel="noopener noreferrer">WhatsApp +34634432487</a>
+      </div>
+      <div>
+        Ayuda gratuita para menores y familias: <strong>INCIBE 017</strong> · <strong>ANAR 900 20 20 10</strong> ·
+        <a href="./">Web para padres y madres</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="videoModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="videoModalTitle" style="margin:0;font-family:var(--font-display);font-size:1.1rem;">Vídeo educativo</h3>
+        <button type="button" id="closeVideoModal" class="btn-pill" aria-label="Cerrar ventana">✕ Cerrar</button>
+      </div>
+      <div id="videoModalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="js/primaria.js?v=20261217-1"></script>
+</body>
+</html>
